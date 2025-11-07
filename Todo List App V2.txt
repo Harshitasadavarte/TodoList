@@ -1,0 +1,88 @@
+src/
+├── app/
+│   ├── core/
+│   │   ├── models/
+│   │   │   ├── user.model.ts
+│   │   │   ├── task.model.ts
+│   │   │   └── category.model.ts
+│   │   ├── services/
+│   │   │   ├── auth.service.ts
+│   │   │   ├── task.service.ts
+│   │   │   └── category.service.ts
+│   │   └── guards/
+│   │       └── auth.guard.ts
+│   │
+│   ├── components/
+│   │   ├── auth/
+│   │   │   ├── login/
+│   │   │   │   ├── login.component.ts
+│   │   │   │   ├── login.component.html
+│   │   │   │   └── login.component.css
+│   │   │   └── register/
+│   │   │       ├── register.component.ts
+│   │   │       ├── register.component.html
+│   │   │       └── register.component.css
+│   │   │
+│   │   ├── dashboard/
+│   │   │   ├── dashboard.component.ts
+│   │   │   ├── dashboard.component.html
+│   │   │   └── dashboard.component.css
+│   │   │
+│   │   ├── tasks/
+│   │   │   ├── task-list/
+│   │   │   │   ├── task-list.component.ts
+│   │   │   │   ├── task-list.component.html
+│   │   │   │   └── task-list.component.css
+│   │   │   ├── task-form/
+│   │   │   │   ├── task-form.component.ts
+│   │   │   │   ├── task-form.component.html
+│   │   │   │   └── task-form.component.css
+│   │   │   └── task-item/
+│   │   │       ├── task-item.component.ts
+│   │   │       ├── task-item.component.html
+│   │   │       └── task-item.component.css
+│   │   │
+│   │   ├── categories/
+│   │   │   ├── category-list/
+│   │   │   │   ├── category-list.component.ts
+│   │   │   │   ├── category-list.component.html
+│   │   │   │   └── category-list.component.css
+│   │   │   └── category-form/
+│   │   │       ├── category-form.component.ts
+│   │   │       ├── category-form.component.html
+│   │   │       └── category-form.component.css
+│   │   │
+│   │   ├── layout/
+│   │   │   ├── header/
+│   │   │   │   ├── header.component.ts
+│   │   │   │   ├── header.component.html
+│   │   │   │   └── header.component.css
+│   │   │   └── footer/
+│   │   │       ├── footer.component.ts
+│   │   │       ├── footer.component.html
+│   │   │       └── footer.component.css
+│   │   │
+│   │   └── shared/
+│   │       └── loader/
+│   │           ├── loader.component.ts
+│   │           ├── loader.component.html
+│   │           └── loader.component.css
+│   │
+│   ├── app.component.ts
+│   ├── app.component.html
+│   ├── app.component.css
+│   ├── app.config.ts
+│   └── app.routes.ts
+│
+├── assets/
+│   ├── images/
+│   └── styles/
+│       └── variables.css
+│
+├── environments/
+│   ├── environment.ts
+│   └── environment.development.ts
+│
+├── styles.css
+├── index.html
+└── main.ts
